@@ -1,0 +1,85 @@
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.nav {
+    padding: 18px 80px;
+}
+
+.container {
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+.nav-container,
+.nav-left,
+.nav-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left {
+    gap: 40px;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 38px;
+}
+
+.pti {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 14px;
+    color: #6A41C6;
+}
+
+.menu {
+    display: flex;
+    gap: 32px;
+}
+
+.menu-items {
+    color: #475467;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.nav-cta {
+    gap: 12px;
+}
+
+.login {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #475467;
+    text-decoration: none;
+}
+.sign-up {
+    background-color: #7F56D9;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #fff;
+    text-decoration: none;
+}
+
+
+
+
+
